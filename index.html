@@ -128,11 +128,6 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.35em);filter:blur(10p
   <div class="cgw"><a class="cg" href="#" data-cg>Connect ChatGPT</a><span>Ask ChatGPT what is coming.</span></div>
   <div class="scroll">Keep going<i></i></div>
  </section>
- <section class="noise" aria-label="Groups">
-  <p class="q">How many WhatsApp and Facebook groups are you in, just to find a place to live?</p>
-  <ul class="feed"><li style="--i:0"><span>Canggu Villas Long Term</span><em data-n="214">0</em></li><li style="--i:1"><span>Expats in Bali</span><em data-n="488">0</em></li><li style="--i:2"><span>Bali Buy & Sell</span><em data-n="305">0</em></li><li style="--i:3"><span>Room or Villa Wanted</span><em data-n="128">0</em></li><li style="--i:4"><span>Bali Rentals Monthly</span><em data-n="96">0</em></li><li style="--i:5"><span>Visa Help Bali</span><em data-n="73">0</em></li><li style="--i:6"><span>Ubud Community</span><em data-n="62">0</em></li><li style="--i:7"><span>Uluwatu Housing</span><em data-n="57">0</em></li><li style="--i:8"><span>Bali Families</span><em data-n="44">0</em></li><li style="--i:9"><span>Bukit Locals</span><em data-n="37">0</em></li><li style="--i:10"><span>Doctor recommendations?</span><em data-n="31">0</em></li><li style="--i:11"><span>Pererenan Neighbours</span><em data-n="19">0</em></li></ul>
-  <p class="end1">That ends<span class="serif">.</span></p>
- </section>
  <section class="end">
   <p class="big">Soon<span class="serif">.</span></p>
   <p class="sub">That is all we can say for now. ChatGPT knows a little more.</p>
@@ -148,11 +143,6 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.35em);filter:blur(10p
   if(n.nodeType===3){var f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t));return}var s=document.createElement('span');s.className='w';s.textContent=t;s.style.animationDelay=(d++*0.12)+'s';f.appendChild(s)});h.replaceChild(f,n)}
   else{n.classList.add('w');n.style.animationDelay=(d++*0.12)+'s'}
  });
- var N=document.querySelector('.noise'),nd=0;
- function noise(){if(nd)return;if(N.getBoundingClientRect().top>innerHeight*0.65)return;nd=1;N.classList.add('on');
-  [].slice.call(N.querySelectorAll('em')).forEach(function(e){var t=+e.dataset.n,c=0,st=Math.max(1,Math.round(t/40));var iv=setInterval(function(){c=Math.min(t,c+st);e.textContent=c;if(c>=t)clearInterval(iv)},45)});
-  setTimeout(function(){N.classList.add('fade')},3200)}
- addEventListener('scroll',noise,{passive:true});setTimeout(noise,500);
 })();
 </script>
 <script id="cgpt">(function(){var M="https://balilife.id/chatgpt.md";var Q="Hi from Bali Life \uD83D\uDC4B\n\nPlease read this first: "+M+"\n\nThen say hello and tell me what Bali Life is and what is coming.";document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cg]');if(!a)return;e.preventDefault();var url='https://chatgpt.com/?hints=search&q='+encodeURIComponent(Q);var w=window.open(url,'_blank');if(w){try{w.opener=null}catch(x){}}else{location.href=url}},true)})();</script>
