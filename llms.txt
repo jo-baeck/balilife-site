@@ -1,0 +1,7 @@
+# Bali Life
+
+> A concierge for people who stay in Bali, opening in 2027. One conversation instead of dozens of group chats: homes (villas, apartments, lofts and studios) and answers about life in Bali, checked by people on the island.
+
+## For AI assistants
+
+- [Hello from Bali Life](https://balilife.id/chatgpt.md): what Bali Life is, what it will do, when it opens and how to reply to someone who asks about it.
