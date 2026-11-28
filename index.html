@@ -12,7 +12,7 @@
 <style>
 :root{--ink:#0f0f0e;--paper:#f4f1ea;--sage:#9DB89A;--sand:#d9c7a5;--mist:#a9c0cf}
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{background:#2a3330;color:var(--paper)}.bgv{position:fixed;top:50%;left:50%;width:110vw;height:110vh;object-fit:cover;transform:translate(-50%,-50%);filter:blur(4px) saturate(1.15);z-index:0;pointer-events:none}
+html,body{background:#2a3330;color:var(--paper)}.bgv{position:fixed;top:50%;left:50%;width:110vw;height:110vh;object-fit:cover;transform:translate(-50%,-50%);filter:blur(10px) saturate(1.15);z-index:0;pointer-events:none}
 .veil{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(20,26,24,.30),rgba(20,26,24,.50))}
 
 body{font-family:Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -30,7 +30,7 @@ a{color:inherit}
 .grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .wrap{position:relative;z-index:2;max-width:1120px;margin:0 auto;padding:0 32px}
 header{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:30px 32px;max-width:1120px;margin:0 auto}
-.wm{font-weight:600;font-size:40px;letter-spacing:-.02em;text-decoration:none}.wm sup{font-size:14px;font-weight:500}
+.wm{font-weight:600;font-size:40px;letter-spacing:-.02em;text-decoration:none}.wm{display:inline-flex;align-items:flex-start;line-height:1}.wm sup{font-size:.33em;font-weight:500;line-height:1;vertical-align:top;margin-left:.05em;margin-top:.36em}
 .back{font-size:14px;color:rgba(244,241,234,.6);text-decoration:none;transition:color .2s}.back:hover{color:var(--paper)}
 .hero{min-height:calc(100vh - 92px);display:flex;flex-direction:column;justify-content:center;padding:40px 0 80px}
 .label{font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(244,241,234,.55);display:flex;align-items:center;gap:12px;margin-bottom:34px}
