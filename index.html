@@ -130,6 +130,23 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.35em);filter:blur(10p
 @media(max-width:640px){.feed li{padding:10px 0}.trust{flex-direction:column;text-align:center}.g{font-size:12.5px;padding:7px 9px 7px 12px;gap:7px}.cloud{gap:8px}.wm{font-size:30px}.over{letter-spacing:.06em;font-size:10px}.wrap,header{padding-left:22px;padding-right:22px}.line{grid-template-columns:1fr;gap:10px;padding:34px 0}.line span{padding-top:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}h1 .w,.lede,.scroll,.cgw,.feed li,.end1{opacity:1;transform:none;filter:none}.dots{display:none}}
 </style>
+<style id="ag-css">
+.ag{margin:0 0 36px;padding:28px 0 0;border-top:1px solid var(--ag-line);text-align:left}
+.ag-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.ag-h>div{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ag-k{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ag-mute)}
+.ag-r{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:500;color:var(--ag-ink)}
+.ag-r i{width:7px;height:7px;border-radius:50%;background:#9DB89A;box-shadow:0 0 0 3px rgba(157,184,154,.25)}
+.ag-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 28px}
+.ag-i{display:block;padding:10px 0;text-decoration:none;color:inherit}
+.ag-i b{display:block;font-size:14px;font-weight:500;color:var(--ag-ink)}
+.ag-i span{display:block;font-size:13px;font-weight:300;color:var(--ag-mute);margin-top:2px}
+.ag-i em{font-style:normal;font-size:10px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--ag-mute);border:1px solid var(--ag-line);border-radius:999px;padding:1px 6px;margin-left:4px;vertical-align:2px}
+a.ag-i:hover b{text-decoration:underline;text-underline-offset:4px}
+.ag-light{--ag-line:var(--line,#e5e5e5);--ag-ink:var(--ink,#1a1a1a);--ag-mute:var(--grey,#767676)}
+.ag-dark{margin-top:72px;--ag-line:rgba(244,241,234,.18);--ag-ink:#f4f1ea;--ag-mute:rgba(244,241,234,.6)}
+@media(max-width:760px){.ag-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 </head>
 <body>
 <video class="bgv" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto" poster="bg-poster.jpg" aria-hidden="true"><source src="bg-v2.mp4" type="video/mp4"></video><div class="veil" aria-hidden="true"></div><div class="glow" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -146,7 +163,11 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.35em);filter:blur(10p
   <p class="sub">Ask ChatGPT if you want to know a little more.</p>
   <div class="cgw c"><a class="cg" href="#" data-cg>Ask ChatGPT</a></div>
   <div class="trust"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><p><b>Accurate and reliable.</b> Every home, price and answer is checked by our team.</p></div>
-  <small>Bali Life™ · Made in Bali · 2027</small>
+  <section class="ag ag-dark" aria-label="For agents">
+ <div class="ag-h"><div><span class="ag-k">Bali Life · For agents</span><span class="ag-r"><i></i>Agent ready</span></div><span class="ag-k">Connect with Bali Life</span></div>
+ <div class="ag-g"><div class="ag-i"><b>MCP Server <em>Soon</em></b><span>Connect AI agents</span></div><div class="ag-i"><b>API &amp; OpenAPI <em>Soon</em></b><span>Access structured data</span></div><div class="ag-i"><b>A2A Protocol <em>Soon</em></b><span>Agent communication</span></div><div class="ag-i"><b>Agent Skills <em>Soon</em></b><span>Discover capabilities</span></div><a class="ag-i" href="llms.txt"><b>AI Knowledge</b><span>llms.txt &amp; docs</span></a><div class="ag-i"><b>Webhooks <em>Soon</em></b><span>Subscribe to events</span></div><div class="ag-i"><b>Authentication <em>Soon</em></b><span>OAuth &amp; permissions</span></div><div class="ag-i"><b>Developer Portal <em>Soon</em></b><span>Build integrations</span></div></div>
+</section>
+<small>Bali Life™ · Made in Bali · 2027</small>
  </section>
 </main>
 <script>
