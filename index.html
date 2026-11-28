@@ -156,5 +156,10 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.35em);filter:blur(10p
 })();
 </script>
 <script id="cgpt">(function(){var M="https://balilife.id/chatgpt.md";var Q="Hi from Bali Life \uD83D\uDC4B\n\nPlease read this first: "+M+"\n\nThen say hello and tell me what Bali Life is and what is coming.";document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cg]');if(!a)return;e.preventDefault();var url='https://chatgpt.com/?hints=search&q='+encodeURIComponent(Q);var w=window.open(url,'_blank');if(w){try{w.opener=null}catch(x){}}else{location.href=url}},true)})();</script>
+<script id="tm-align">(function(){
+function ink(el,t){var S=4,cs=getComputedStyle(el),fs=parseFloat(cs.fontSize)*S,c=document.createElement('canvas'),W=Math.ceil(fs*4),H=Math.ceil(fs*3);c.width=W;c.height=H;var x=c.getContext('2d');x.font=cs.fontStyle+' '+cs.fontWeight+' '+fs+'px '+cs.fontFamily;x.textBaseline='alphabetic';x.fillStyle='#000';var by=Math.round(fs*2);x.fillText(t,4,by);var d=x.getImageData(0,0,W,H).data;for(var y=0;y<H;y++){for(var i=0;i<W;i++){if(d[(y*W+i)*4+3]>110)return (by-y)/S}}return 0}
+function base(el){var n=null;for(var k=0;k<el.childNodes.length;k++){if(el.childNodes[k].nodeType===3&&el.childNodes[k].textContent.trim()){n=el.childNodes[k];break}}var r=document.createRange();r.selectNodeContents(n);var top=r.getBoundingClientRect().top,cs=getComputedStyle(el),x=document.createElement('canvas').getContext('2d');x.font=cs.fontStyle+' '+cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;return top+x.measureText(n.textContent).fontBoundingBoxAscent}
+function a(){var w=document.querySelector('.wm'),s=w&&w.querySelector('sup');if(!s)return;s.style.marginTop='0px';var capTop=base(w)-ink(w,'B'),tmTop=base(s)-ink(s,'™');s.style.marginTop=(capTop-tmTop)+'px'}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(a);a();addEventListener('resize',a)})();</script>
 </body>
 </html>
