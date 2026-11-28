@@ -27,7 +27,7 @@
 <style>
 :root{--ink:#0f0f0e;--paper:#f4f1ea;--sage:#9DB89A;--sand:#d9c7a5;--mist:#a9c0cf}
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{background:#2a3330;color:var(--paper)}.bgv{position:fixed;top:50%;left:50%;width:110vw;height:110vh;object-fit:cover;transform:translate(-50%,-50%);filter:blur(18px) saturate(1.15);z-index:0;pointer-events:none}
+html,body{background:#2a3330;color:var(--paper)}.bgv{background:#2a3330 url(bg-poster.jpg) center/cover no-repeat;position:fixed;top:50%;left:50%;width:110vw;height:110vh;object-fit:cover;transform:translate(-50%,-50%);filter:blur(18px) saturate(1.15);z-index:0;pointer-events:none}
 .veil{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(20,26,24,.30),rgba(20,26,24,.50))}
 
 body{font-family:Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -132,7 +132,7 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(.35em);filter:blur(10p
 </style>
 </head>
 <body>
-<video class="bgv" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="about-hero.mp4" type="video/mp4"></video><div class="veil" aria-hidden="true"></div><div class="glow" aria-hidden="true"><i></i><i></i><i></i></div>
+<video class="bgv" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto" poster="bg-poster.jpg" aria-hidden="true"><source src="bg-v2.mp4" type="video/mp4"></video><div class="veil" aria-hidden="true"></div><div class="glow" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="grain" aria-hidden="true"></div><div class="gridbg" aria-hidden="true"></div><div class="scan" aria-hidden="true"></div>
 <header><span class="wm">Bali Life<sup>™</sup></span></header>
 <main class="wrap">
@@ -164,5 +164,10 @@ function ink(el,t){var S=4,cs=getComputedStyle(el),fs=parseFloat(cs.fontSize)*S,
 function base(el){var n=null;for(var k=0;k<el.childNodes.length;k++){if(el.childNodes[k].nodeType===3&&el.childNodes[k].textContent.trim()){n=el.childNodes[k];break}}var r=document.createRange();r.selectNodeContents(n);var top=r.getBoundingClientRect().top,cs=getComputedStyle(el),x=document.createElement('canvas').getContext('2d');x.font=cs.fontStyle+' '+cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;return top+x.measureText(n.textContent).fontBoundingBoxAscent}
 function a(){var w=document.querySelector('.wm'),s=w&&w.querySelector('sup');if(!s)return;s.style.marginTop='0px';var capTop=base(w)-ink(w,'B'),tmTop=base(s)-ink(s,'™');s.style.marginTop=(capTop-tmTop)+'px'}
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(a);a();addEventListener('resize',a)})();</script>
+<script id="bgv-play">(function(){var v=document.querySelector('.bgv');if(!v)return;v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');
+function go(){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+go();v.addEventListener('canplay',go,{once:true});
+['touchstart','pointerdown','scroll','keydown'].forEach(function(e){window.addEventListener(e,function h(){if(v.paused)go();},{passive:true,once:true});});
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&v.paused)go();});})();</script>
 </body>
 </html>
